@@ -1,1 +1,2 @@
 # antybiotyki
+print("hello")
